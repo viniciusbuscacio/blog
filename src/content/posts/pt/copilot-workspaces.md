@@ -2,6 +2,7 @@
 title: "Copilot Workspaces: conhecimento compartilhado para o trabalho em equipe"
 description: "Como o Copilot Workspaces amplia a proposta do Notebooks para a colaboração e o conhecimento das equipes."
 date: 2026-12-02
+image: /images/posts/copilot-workspaces.png
 tags: [copilot, ai, collaboration]
 lang: pt
 slug: copilot-workspaces
