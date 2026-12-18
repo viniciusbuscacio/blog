@@ -38,6 +38,7 @@ const GA_ID = 'G-M5LPZG24SP';
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="generator" content={Astro.generator} />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="alternate" type="application/rss+xml" title="Vinicius Buscacio" href={`/${lang}/rss.xml`} />
 
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
@@ -141,7 +142,7 @@ const GA_ID = 'G-M5LPZG24SP';
 
       <footer class="site-footer">
         <span></span>
-        <span>© 2026 Vinicius Buscacio · <a href="https://astro.build">Astro</a></span>
+        <span>© 2026 Vinicius Buscacio · <a href={`/${lang}/rss.xml`}>RSS</a> · <a href="https://www.linkedin.com/in/viniciusbuscacio/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://astro.build">Astro</a></span>
       </footer>
     </div>
 

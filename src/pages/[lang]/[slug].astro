@@ -46,12 +46,6 @@ const formattedDate = post.data.date.toLocaleDateString(
       <h1>{post.data.title}</h1>
       <p>{post.data.description}</p>
 
-      <div class="tag-row" style="margin-top:18px;margin-bottom:0">
-        {post.data.tags.map((tag: string) => (
-          <a href={getLocalizedPath(`/tags/${tag}`, lang)} class="tag-link">{tag}</a>
-        ))}
-      </div>
-
       {post.data.translations && (
         <div class="translation-links">
           {t('post.availableIn')}:
