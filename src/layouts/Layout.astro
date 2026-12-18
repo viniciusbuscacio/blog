@@ -26,7 +26,7 @@ const {
 const t = useTranslations(lang);
 const currentPath = Astro.url.pathname.replace(`/${lang}`, '') || '/';
 const canonicalUrl = `https://viniciusbuscacio.blog${Astro.url.pathname}`;
-const ogImage = image || 'https://viniciusbuscacio.blog/og-default.png';
+const ogImage = image ? (image.startsWith('http') ? image : `https://viniciusbuscacio.blog${image}`) : 'https://viniciusbuscacio.blog/og-default.png';
 const fullTitle = `${title} | Vinicius Buscacio`;
 const GA_ID = 'G-M5LPZG24SP';
 ---
