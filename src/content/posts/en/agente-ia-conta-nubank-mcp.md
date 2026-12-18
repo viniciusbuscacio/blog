@@ -3,6 +3,7 @@ title: "I connected my AI agent to my Nubank account"
 description: "Nubank announced Nubank for AIs: customers connect an external AI agent to their account via MCP, with authorization in the app. I tested it today and the process was simple."
 date: 2026-12-18
 tags: [ai, agents, mcp, nubank]
+image: /images/posts/agente-ia-conta-nubank-mcp.svg
 lang: en
 slug: agente-ia-conta-nubank-mcp
 category: AI Agents
